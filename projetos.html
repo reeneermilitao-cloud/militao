@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rener Militão Roque — Projetos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+<a href="index.html">Sobre</a>
+<a href="habilidades.html">Habilidades</a>
+<a href="projetos.html">Projetos</a>
+<a href="contato.html">Contato</a>
+</nav>
+<header><h1>Projetos / Experiências</h1></header>
+<div class="container">
+<section id="projetos" class="fade-in">
+<div class="projects">
+<div>
+<img src="img/projeto1.jpg" alt="Projeto 1">
+<h3>Levantamento Topográfico Rural</h3>
+<p>Descrição breve do trabalho realizado, local, tecnologia usada, etc.</p>
+<a href="#" class="btn">Ver Mais</a>
+</div>
+<div>
+<img src="img/projeto2.jpg" alt="Projeto 2">
+<h3>Mapeamento de Área Urbana</h3>
+<p>Descrição breve do projeto e resultados.</p>
+<a href="#" class="btn">Ver Mais</a>
+</div>
+</div>
+</section>
+</div>
+<footer>
+<p>© 2025 Rener Militão Roque — Todos os direitos reservados.</p>
+</footer>
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = { threshold: 0.2 };
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+entries.forEach(entry => {if(!entry.isIntersecting) return; entry.target.classList.add('visible'); observer.unobserve(entry.target);});
+}, appearOptions);
+faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+</body>
+</html>

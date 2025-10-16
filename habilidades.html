@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rener Militão Roque — Habilidades</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+<a href="index.html">Sobre</a>
+<a href="habilidades.html">Habilidades</a>
+<a href="projetos.html">Projetos</a>
+<a href="contato.html">Contato</a>
+</nav>
+<header><h1>Habilidades Técnicas</h1></header>
+<div class="container">
+<section id="habilidades" class="fade-in">
+<div class="skills">
+<div>GPS / Estação Total</div>
+<div>AutoCAD / Civil 3D</div>
+<div>Drones / Fotogrametria</div>
+<div>QGIS / ArcGIS</div>
+<div>Excel / Planilhas</div>
+<div>Outros softwares de topografia</div>
+</div>
+</section>
+</div>
+<footer>
+<p>© 2025 Rener Militão Roque — Todos os direitos reservados.</p>
+</footer>
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = { threshold: 0.2 };
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+entries.forEach(entry => {if(!entry.isIntersecting) return; entry.target.classList.add('visible'); observer.unobserve(entry.target);});
+}, appearOptions);
+faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+</body>
+</html>

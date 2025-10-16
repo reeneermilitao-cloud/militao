@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rener Militão Roque — Sobre</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+<a href="index.html">Sobre</a>
+<a href="habilidades.html">Habilidades</a>
+<a href="projetos.html">Projetos</a>
+<a href="contato.html">Contato</a>
+</nav>
+<header>
+<h1>Rener Militão Roque</h1>
+<p>Topógrafo | Caririaçu, Ceará</p>
+</header>
+<div class="container">
+<section id="sobre" class="fade-in">
+<h2>Sobre Mim</h2>
+<p>Olá! Eu sou o Rener Militão Roque. Moro em Caririaçu, Ceará e trabalho como topógrafo. Busco aprender cada dia e ter novas experiências.</p>
+</section>
+</div>
+<footer>
+<p>© 2025 Rener Militão Roque — Todos os direitos reservados.</p>
+</footer>
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = { threshold: 0.2 };
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+entries.forEach(entry => {if(!entry.isIntersecting) return; entry.target.classList.add('visible'); observer.unobserve(entry.target);});
+}, appearOptions);
+faders.forEach(fader => appearOnScroll.observe(fader));
+</script>
+</body>
+</html>
